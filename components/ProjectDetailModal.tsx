@@ -177,10 +177,12 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                 ></iframe>
               ) : (
                 <video 
+                  key={project.videoUrl}
                   className="absolute inset-0 w-full h-full object-contain bg-black"
                   controls
                   playsInline
                   preload="metadata"
+                  poster={project.videoPosterUrl}
                 >
                   <source src={project.videoUrl} type="video/mp4" />
                   <source src={project.videoUrl} type="video/quicktime" />

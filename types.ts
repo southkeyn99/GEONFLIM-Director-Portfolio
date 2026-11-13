@@ -32,6 +32,7 @@ export interface Project {
   runtime?: string;
   aspectRatio?: string;
   videoUrl?: string;
+  videoPosterUrl?: string;
 }
 
 export interface DirectorInfo {
