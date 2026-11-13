@@ -33,6 +33,7 @@ export const PROJECTS: Project[] = [
     role: 'Director / Writer',
     genre: 'Black Comedy',
     runtime: '12min 51sec',
+    videoUrl: '/assets/aistudio/_______________________________8ad25534.mp4',
     posterUrl: 'https://drive.google.com/file/d/1AyMsoQZoAKnIG3zZIWEY4vngCHZoczkx/view?usp=sharing',
     synopsis: `자살을 결심한 작가, 죽기 전 마지막으로 유서를 쓰려는데 첫 문장부터 마음에 들지 않는다. 고치고 또 고치고... 끝없이 유서를 퇴고하게 되는데...`,
     awardsList: [
@@ -97,6 +98,7 @@ export const PROJECTS: Project[] = [
     genre: 'Drama, Thriller',
     runtime: '27min 20sec',
     aspectRatio: '1.85:1',
+    videoUrl: '/assets/aistudio/________________________3b17bb41.mp4',
     posterUrl: 'https://drive.google.com/file/d/1fIbdw1dSNKyyWT4EV9rP6op-vsJnDDgX/view?usp=share_link',
     synopsis: `어릴적 아버지의 폭력으로 집을 나온 이후, 공황장애를 얻게 된 현수. 
 20년만에 누나의 부탁으로 치매에 걸린 아버지를 돌보게 된다.`,
@@ -196,6 +198,7 @@ export const PROJECTS: Project[] = [
     genre: 'Fantasy, Thriller',
     runtime: '20min 10sec',
     aspectRatio: '2:1',
+    videoUrl: '/assets/aistudio/_______________fa3ca49d.mp4',
     posterUrl: 'https://drive.google.com/file/d/1R6YheFAS7qbKeM0PWPcKincVqvhATKjy/view?usp=share_link',
     synopsis: `“죽은 사람 무덤 앞에서 춤을 추면, 그 사람의 영혼을 부를 수 있다.” 
 지애는 아버지의 무덤 앞에서 탭 댄스를 추려고 한다. 
@@ -228,6 +231,7 @@ export const PROJECTS: Project[] = [
     genre: 'Mystery',
     runtime: '63min 47sec',
     aspectRatio: '2.35:1',
+    videoUrl: '/assets/aistudio/________________________________8e529f00.mp4',
     posterUrl: 'https://drive.google.com/file/d/1deNl-oHGpSjmVxd5CbFZovAMTsyAFLPm/view?usp=share_link',
     description: `"우리도 그린스크린처럼\n‘나’라는 역할에서 벗어나, 무한한 가능성을 가질 순 없는 걸까."`,
     synopsis: `해변에서 녹색 페인트를 뒤집어쓰고 실종된 의문의 여자 
@@ -476,6 +480,7 @@ export const PROJECTS: Project[] = [
     genre: 'Mystery',
     runtime: '63min 47sec',
     aspectRatio: '2.35:1',
+    videoUrl: '/assets/aistudio/________________________________8e529f00.mp4',
     posterUrl: 'https://drive.google.com/file/d/1deNl-oHGpSjmVxd5CbFZovAMTsyAFLPm/view?usp=share_link',
     description: `"우리도 그린스크린처럼\n‘나’라는 역할에서 벗어나, 무한한 가능성을 가질 순 없는 걸까."`,
     synopsis: `해변에서 녹색 페인트를 뒤집어쓰고 실종된 의문의 여자 

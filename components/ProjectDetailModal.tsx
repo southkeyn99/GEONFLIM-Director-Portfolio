@@ -1,6 +1,7 @@
 import React, { useEffect } from 'react';
 import { Project } from '../types';
 import { formatImageUrl } from '../utils/imageHelper';
+import { getEmbedUrl } from '../utils/videoHelper';
 
 interface ProjectDetailModalProps {
   project: Project | null;
@@ -44,8 +45,12 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
         <i className="fas fa-times text-2xl group-hover:rotate-90 transition-transform duration-300"></i>
       </button>
 
-      <div className="w-full max-w-7xl px-6 md:px-12 pt-24 md:pt-48 pb-24 mx-auto">
-        <div className="flex flex-col lg:flex-row gap-16 lg:gap-32 mb-48 relative items-start justify-center">
+      <div className="w-full max-w-7xl px-6 md:px-12 pt-24 md:pt-48 pb-24 mx-auto space-y-32">
+
+
+        {/* Project Information Grid */}
+        <div className="flex flex-col lg:flex-row gap-16 lg:gap-32 relative items-start justify-center">
+          {/* Left Column: Poster & Metadata */}
           <div className="w-full lg:w-[400px] flex-shrink-0 lg:sticky lg:top-32 h-fit space-y-10">
             <div className="aspect-[3/4.2] overflow-hidden bg-neutral-950 border border-white/5 shadow-2xl relative">
               {project.posterUrl ? (
@@ -77,22 +82,9 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                 </div>
               ))}
             </div>
-
-            {project.youtubeUrl && (
-              <div className="pt-2">
-                <a 
-                  href={project.youtubeUrl} 
-                  target="_blank" 
-                  rel="noreferrer" 
-                  className="inline-flex items-center gap-3 text-red-600 hover:text-red-500 text-xs tracking-widest uppercase font-bold"
-                >
-                  <i className="fab fa-youtube text-lg"></i>
-                  <span>Watch on YouTube</span>
-                </a>
-              </div>
-            )}
           </div>
 
+          {/* Right Column: Title, Synopsis, Recognition */}
           <div className="flex-grow space-y-24 max-w-2xl">
             <div className="space-y-4">
               <h2 className="text-4xl md:text-5xl lg:text-7xl font-serif text-white tracking-tight leading-[1.1] uppercase break-keep">
@@ -159,8 +151,46 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                 </ul>
               </div>
             )}
+
+
           </div>
         </div>
+
+
+
+        {/* Project Video Section (스틸컷 바로 위 배치) */}
+        {project.videoUrl && (
+          <div className="w-full border-t border-white/5 pt-40">
+            <div className="flex flex-col items-center gap-10 mb-16">
+               <h3 className="text-[10px] uppercase tracking-[1em] text-yellow-600 font-black">Feature Video</h3>
+               <div className="w-px h-24 bg-gradient-to-b from-yellow-600/30 to-transparent"></div>
+            </div>
+            
+            <div className="aspect-video w-full bg-neutral-900 border border-white/5 shadow-2xl relative overflow-hidden">
+              {getEmbedUrl(project.videoUrl) ? (
+                <iframe 
+                  src={getEmbedUrl(project.videoUrl)!}
+                  className="absolute inset-0 w-full h-full"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                  title={`${project.title} Video`}
+                ></iframe>
+              ) : (
+                <video 
+                  className="absolute inset-0 w-full h-full object-contain bg-black"
+                  controls
+                  playsInline
+                  preload="metadata"
+                >
+                  <source src={project.videoUrl} type="video/mp4" />
+                  <source src={project.videoUrl} type="video/quicktime" />
+                  <source src={project.videoUrl} />
+                  Your browser does not support the video tag.
+                </video>
+              )}
+            </div>
+          </div>
+        )}
 
         <div className="space-y-16 border-t border-white/5 pt-40">
           <div className="flex flex-col items-center gap-10 mb-16">

@@ -32,11 +32,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
   }, [searchParams, projects]);
 
   const handleProjectClick = (project: Project) => {
-    if (isCommercial) {
-      window.open(project.link || DIRECTOR_INFO.adPortfolio, '_blank');
-    } else {
-      setSearchParams({ project: project.id });
-    }
+    setSearchParams({ project: project.id });
   };
 
   const handleCloseModal = () => {
@@ -96,31 +92,35 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                 <div className="absolute inset-0 bg-black/0 group-hover:bg-black/10 transition-all duration-500"></div>
 
                 {/* Hover Overlay: Synopsis & Basic Info */}
-                {!isCommercial && (
-                  <div className="absolute inset-0 bg-black/85 flex flex-col items-center justify-center p-6 md:p-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 backdrop-blur-sm pointer-events-none">
-                    <div className="space-y-5 text-center opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100 font-sans">
-                      <div className="space-y-2">
-                        <p className="text-[9px] text-yellow-500 uppercase tracking-[0.3em] font-black">Information</p>
-                        <div className="flex flex-col gap-1">
-                          <p className="text-white text-[11px] md:text-xs font-bold tracking-tight uppercase">
-                            {project.genre || 'Drama'}
-                          </p>
-                          <p className="text-neutral-400 text-[10px] md:text-[11px] tracking-widest font-medium uppercase">
-                            {project.runtime || 'N/A'}
-                          </p>
-                        </div>
-                      </div>
-                      
-                      <div className="w-6 h-[1px] bg-white/20 mx-auto"></div>
-                      
-                      {project.synopsis && (
-                        <p className="text-neutral-200 text-[11px] md:text-[12px] leading-relaxed line-clamp-8 font-normal break-keep">
-                          {project.synopsis}
+                <div className="absolute inset-0 bg-black/85 flex flex-col items-center justify-center p-6 md:p-8 opacity-0 group-hover:opacity-100 transition-opacity duration-500 backdrop-blur-sm pointer-events-none">
+                  <div className="space-y-5 text-center opacity-0 group-hover:opacity-100 transition-opacity duration-700 delay-100 font-sans">
+                    <div className="space-y-2">
+                      <p className="text-[9px] text-yellow-500 uppercase tracking-[0.3em] font-black">Information</p>
+                      <div className="flex flex-col gap-1">
+                        <p className="text-white text-[11px] md:text-xs font-bold tracking-tight uppercase">
+                          {project.genre || (isCommercial ? 'Commercial' : 'Drama')}
                         </p>
-                      )}
+                        <p className="text-neutral-400 text-[10px] md:text-[11px] tracking-widest font-medium uppercase">
+                          {project.runtime || (isCommercial ? project.year : 'N/A')}
+                        </p>
+                      </div>
                     </div>
+                    
+                    <div className="w-6 h-[1px] bg-white/20 mx-auto"></div>
+                    
+                    {(project.synopsis || project.description) && (
+                      <p className="text-neutral-200 text-[11px] md:text-[12px] leading-relaxed line-clamp-8 font-normal break-keep">
+                        {project.synopsis || project.description}
+                      </p>
+                    )}
+
+                    {isCommercial && (
+                      <div className="pt-2">
+                         <span className="text-[10px] text-yellow-600 uppercase tracking-widest font-bold border border-yellow-600/30 px-3 py-1">View Details</span>
+                      </div>
+                    )}
                   </div>
-                )}
+                </div>
               </div>
 
               {/* 정보 영역: 제목 아래 역할 및 수상 정보 추가 */}
@@ -184,12 +184,10 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
       </div>
 
       {/* 영화 상세 정보 모달 */}
-      {!isCommercial && (
-        <ProjectDetailModal 
-          project={selectedProject} 
-          onClose={handleCloseModal} 
-        />
-      )}
+      <ProjectDetailModal 
+        project={selectedProject} 
+        onClose={handleCloseModal} 
+      />
     </div>
   );
 };
