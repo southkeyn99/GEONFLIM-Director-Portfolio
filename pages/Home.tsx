@@ -97,11 +97,41 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                         {project.awardsList.map((award, idx) => {
                           const text = typeof award === 'string' ? award : award.text;
                           const link = typeof award === 'object' ? award.link : undefined;
+                          const suffixText = typeof award === 'object' ? award.suffixText : undefined;
+                          const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
 
                           return (
                             <li key={idx} className="text-neutral-400 text-[14px] md:text-[16px] font-normal leading-relaxed flex items-start gap-3">
                               <span className="text-neutral-600 mt-1.5 text-[8px] flex-shrink-0">●</span>
-                              {link ? (
+                              {suffixText ? (
+                                <span className="flex-1 opacity-90">
+                                  {link ? (
+                                    <a 
+                                      href={link}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="hover:opacity-100 hover:text-yellow-400 hover:underline transition-colors cursor-pointer"
+                                    >
+                                      {text}
+                                    </a>
+                                  ) : (
+                                    text
+                                  )}
+                                  {' '}
+                                  {suffixLink ? (
+                                    <a 
+                                      href={suffixLink}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      className="hover:opacity-100 hover:text-yellow-400 hover:underline transition-colors cursor-pointer"
+                                    >
+                                      {suffixText}
+                                    </a>
+                                  ) : (
+                                    suffixText
+                                  )}
+                                </span>
+                              ) : link ? (
                                 <a 
                                   href={link}
                                   target="_blank"
@@ -312,11 +342,43 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                         {project.awardsList.slice(0, 3).map((award, idx) => {
                           const text = typeof award === 'string' ? award : award.text;
                           const link = typeof award === 'object' ? award.link : undefined;
+                          const suffixText = typeof award === 'object' ? award.suffixText : undefined;
+                          const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
 
                           return (
                             <div key={idx} className="flex items-start gap-2">
                               <i className="fas fa-award text-[8px] text-yellow-600 mt-1"></i>
-                              {link ? (
+                              {suffixText ? (
+                                <p className="text-[9px] md:text-[10px] text-neutral-500 leading-tight italic line-clamp-1">
+                                  {link ? (
+                                    <a
+                                      href={link}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      onClick={(e) => e.stopPropagation()}
+                                      className="hover:text-yellow-400 hover:underline cursor-pointer transition-colors"
+                                    >
+                                      {text}
+                                    </a>
+                                  ) : (
+                                    text
+                                  )}
+                                  {' '}
+                                  {suffixLink ? (
+                                    <a
+                                      href={suffixLink}
+                                      target="_blank"
+                                      rel="noopener noreferrer"
+                                      onClick={(e) => e.stopPropagation()}
+                                      className="hover:text-yellow-400 hover:underline cursor-pointer transition-colors"
+                                    >
+                                      {suffixText}
+                                    </a>
+                                  ) : (
+                                    suffixText
+                                  )}
+                                </p>
+                              ) : link ? (
                                 <a
                                   href={link}
                                   target="_blank"

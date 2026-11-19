@@ -10,6 +10,8 @@ export enum ProjectCategory {
 export interface AwardItem {
   text: string;
   link?: string;
+  suffixText?: string;
+  suffixLink?: string;
 }
 
 export interface Project {

@@ -129,11 +129,41 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                   {project.awardsList.map((award, i) => {
                     const text = typeof award === 'string' ? award : award.text;
                     const link = typeof award === 'object' ? award.link : undefined;
+                    const suffixText = typeof award === 'object' ? award.suffixText : undefined;
+                    const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
 
                     return (
                       <li key={i} className="flex items-start gap-5 text-neutral-400 text-base md:text-lg font-light group">
                         <span className="w-1.5 h-1.5 rounded-full bg-neutral-600 mt-2.5 group-hover:bg-neutral-400 transition-colors"></span>
-                        {link ? (
+                        {suffixText ? (
+                          <span className="leading-snug">
+                            {link ? (
+                              <a 
+                                href={link}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="group-hover:text-white hover:text-yellow-400 hover:underline transition-colors duration-300 cursor-pointer"
+                              >
+                                {text}
+                              </a>
+                            ) : (
+                              <span className="group-hover:text-white transition-colors duration-300">{text}</span>
+                            )}
+                            {' '}
+                            {suffixLink ? (
+                              <a 
+                                href={suffixLink}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="group-hover:text-white hover:text-yellow-400 hover:underline transition-colors duration-300 cursor-pointer"
+                              >
+                                {suffixText}
+                              </a>
+                            ) : (
+                              <span className="group-hover:text-white transition-colors duration-300">{suffixText}</span>
+                            )}
+                          </span>
+                        ) : link ? (
                           <a 
                             href={link}
                             target="_blank"

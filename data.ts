@@ -111,8 +111,8 @@ export const PROJECTS: Project[] = [
       { text: '2026 팔마·바사스 국제 단편 영화제 U-NEXT SELECTION' },
       { text: '제 36회 유바리국제판타스틱영화제 국제단편경쟁', link: 'https://www.yubari-fanta.com/film/panic-disorder' },
       { text: '제 13회 목포국도1호선독립영화제 단편경쟁', link: 'https://nr1iff.com/filmdetail/장애물넘기/아부지' },
-      { text: '나스 쇼트 필름페스티벌-나스어워드 2026', link: 'https://filmfest.nasu-fc.com/?pro=「父ちゃん」' },
-      { text: '제18회 후쿠오카 인디펜던트 영화제 2026 경쟁 부문 (배우상 노미네이트)', link: 'https://fidff.com/2026_films/competition/4929/' }
+      { text: '나스 쇼트 필름페스티벌-나스어워드 2026', link: 'https://filmfest.nasu-fc.com/?pro=「父ちゃん」', suffixText: '최우수상', suffixLink: 'https://www.instagram.com/p/Dfv01lqH-NL/?img_index=2' },
+      { text: '제18회 후쿠오카 인디펜던트 영화제 2026 경쟁 부문 (배우상, 작품상 노미네이트)', link: 'https://fidff.com/2026_films/competition/4929/' }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/1UQ7MLFAol5oGzx194FkiwXu9iDBbgU8D/view?usp=sharing',
