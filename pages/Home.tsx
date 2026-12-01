@@ -4,6 +4,7 @@ import { Link, useSearchParams } from 'react-router-dom';
 import { Project, DirectorInfo, ProjectCategory } from '../types';
 import { formatImageUrl } from '../utils/imageHelper';
 import ProjectDetailModal from '../components/ProjectDetailModal';
+import LaurelIcon from '../components/LaurelIcon';
 
 interface HomeProps {
   projects: Project[];
@@ -99,50 +100,65 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                           const link = typeof award === 'object' ? award.link : undefined;
                           const suffixText = typeof award === 'object' ? award.suffixText : undefined;
                           const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
+                          const isAward = typeof award === 'object' && Boolean(award.isAward);
+                          const isFestival = typeof award === 'object' && (Boolean(award.isFestival) || isAward);
+                          const laurelColor = isAward ? 'text-yellow-600' : 'text-neutral-500';
+                          const textColor = isAward ? 'text-yellow-600 font-medium opacity-100' : 'text-neutral-400 font-normal opacity-90';
+                          const linkHoverColor = isAward ? 'hover:text-yellow-500' : 'hover:text-yellow-400';
 
                           return (
-                            <li key={idx} className="text-neutral-400 text-[14px] md:text-[16px] font-normal leading-relaxed flex items-start gap-3">
-                              <span className="text-neutral-600 mt-1.5 text-[8px] flex-shrink-0">●</span>
-                              {suffixText ? (
-                                <span className="flex-1 opacity-90">
-                                  {link ? (
-                                    <a 
-                                      href={link}
-                                      target="_blank"
-                                      rel="noopener noreferrer"
-                                      className="hover:opacity-100 hover:text-yellow-400 hover:underline transition-colors cursor-pointer"
-                                    >
-                                      {text}
-                                    </a>
-                                  ) : (
-                                    text
-                                  )}
-                                  {' '}
-                                  {suffixLink ? (
-                                    <a 
-                                      href={suffixLink}
-                                      target="_blank"
-                                      rel="noopener noreferrer"
-                                      className="hover:opacity-100 hover:text-yellow-400 hover:underline transition-colors cursor-pointer"
-                                    >
-                                      {suffixText}
-                                    </a>
-                                  ) : (
-                                    suffixText
-                                  )}
-                                </span>
-                              ) : link ? (
-                                <a 
-                                  href={link}
-                                  target="_blank"
-                                  rel="noopener noreferrer"
-                                  className="flex-1 opacity-90 hover:opacity-100 hover:text-yellow-400 hover:underline transition-colors cursor-pointer"
-                                >
-                                  {text}
-                                </a>
-                              ) : (
-                                <span className="flex-1 opacity-90">{text}</span>
+                            <li key={idx} className={`text-[14px] md:text-[16px] leading-relaxed flex items-start gap-3 ${isAward ? 'text-yellow-600 font-medium' : 'text-neutral-400 font-normal'}`}>
+                              {!isFestival && (
+                                <span className="text-neutral-600 mt-1.5 text-[8px] flex-shrink-0">●</span>
                               )}
+                              <span className={`flex-1 ${textColor}`}>
+                                {isFestival && (
+                                  <LaurelIcon side="left" className={`w-2.5 h-5 ${laurelColor} inline-block mr-1 -mt-0.5 align-middle`} />
+                                )}
+                                {suffixText ? (
+                                  <>
+                                    {link ? (
+                                      <a 
+                                        href={link}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className={`hover:opacity-100 ${linkHoverColor} hover:underline transition-colors cursor-pointer`}
+                                      >
+                                        {text}
+                                      </a>
+                                    ) : (
+                                      text
+                                    )}
+                                    {' '}
+                                    {suffixLink ? (
+                                      <a 
+                                        href={suffixLink}
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                        className={`hover:opacity-100 ${linkHoverColor} hover:underline transition-colors cursor-pointer`}
+                                      >
+                                        {suffixText}
+                                      </a>
+                                    ) : (
+                                      suffixText
+                                    )}
+                                  </>
+                                ) : link ? (
+                                  <a 
+                                    href={link}
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                    className={`hover:opacity-100 ${linkHoverColor} hover:underline transition-colors cursor-pointer`}
+                                  >
+                                    {text}
+                                  </a>
+                                ) : (
+                                  text
+                                )}
+                                {isFestival && (
+                                  <LaurelIcon side="right" className={`w-2.5 h-5 ${laurelColor} inline-block ml-1 -mt-0.5 align-middle`} />
+                                )}
+                              </span>
                             </li>
                           );
                         })}
@@ -344,19 +360,28 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                           const link = typeof award === 'object' ? award.link : undefined;
                           const suffixText = typeof award === 'object' ? award.suffixText : undefined;
                           const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
+                          const isAward = typeof award === 'object' && Boolean(award.isAward);
+                          const isFestival = typeof award === 'object' && (Boolean(award.isFestival) || isAward);
+                          const laurelColor = isAward ? 'text-yellow-600' : 'text-neutral-500';
+                          const textColor = isAward ? 'text-yellow-600 font-medium' : 'text-neutral-500';
+                          const linkHoverColor = isAward ? 'hover:text-yellow-500' : 'hover:text-yellow-400';
 
                           return (
-                            <div key={idx} className="flex items-start gap-2">
-                              <i className="fas fa-award text-[8px] text-yellow-600 mt-1"></i>
+                            <div key={idx} className={`flex items-center ${isFestival ? 'gap-0.5' : 'gap-2'} min-w-0`}>
+                              {isFestival ? (
+                                <LaurelIcon side="left" className={`w-[7px] h-3.5 ${laurelColor} flex-shrink-0`} />
+                              ) : (
+                                <i className="fas fa-award text-[8px] text-yellow-600 flex-shrink-0"></i>
+                              )}
                               {suffixText ? (
-                                <p className="text-[9px] md:text-[10px] text-neutral-500 leading-tight italic line-clamp-1">
+                                <p className={`text-[9px] md:text-[10px] ${textColor} leading-tight italic truncate`}>
                                   {link ? (
                                     <a
                                       href={link}
                                       target="_blank"
                                       rel="noopener noreferrer"
                                       onClick={(e) => e.stopPropagation()}
-                                      className="hover:text-yellow-400 hover:underline cursor-pointer transition-colors"
+                                      className={`${linkHoverColor} hover:underline cursor-pointer transition-colors`}
                                     >
                                       {text}
                                     </a>
@@ -370,7 +395,7 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                                       target="_blank"
                                       rel="noopener noreferrer"
                                       onClick={(e) => e.stopPropagation()}
-                                      className="hover:text-yellow-400 hover:underline cursor-pointer transition-colors"
+                                      className={`${linkHoverColor} hover:underline cursor-pointer transition-colors`}
                                     >
                                       {suffixText}
                                     </a>
@@ -384,14 +409,17 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                                   target="_blank"
                                   rel="noopener noreferrer"
                                   onClick={(e) => e.stopPropagation()}
-                                  className="text-[9px] md:text-[10px] text-neutral-500 hover:text-yellow-400 hover:underline leading-tight italic line-clamp-1 cursor-pointer transition-colors"
+                                  className={`text-[9px] md:text-[10px] ${textColor} ${linkHoverColor} hover:underline leading-tight italic truncate cursor-pointer transition-colors`}
                                 >
                                   {text}
                                 </a>
                               ) : (
-                                <p className="text-[9px] md:text-[10px] text-neutral-500 leading-tight italic line-clamp-1">
+                                <p className={`text-[9px] md:text-[10px] ${textColor} leading-tight italic truncate`}>
                                   {text}
                                 </p>
+                              )}
+                              {isFestival && (
+                                <LaurelIcon side="right" className={`w-[7px] h-3.5 ${laurelColor} flex-shrink-0`} />
                               )}
                             </div>
                           );

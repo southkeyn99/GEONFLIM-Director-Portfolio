@@ -2,6 +2,7 @@ import React, { useEffect } from 'react';
 import { Project } from '../types';
 import { formatImageUrl } from '../utils/imageHelper';
 import { getEmbedUrl } from '../utils/videoHelper';
+import LaurelIcon from './LaurelIcon';
 
 interface ProjectDetailModalProps {
   project: Project | null;
@@ -131,50 +132,64 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                     const link = typeof award === 'object' ? award.link : undefined;
                     const suffixText = typeof award === 'object' ? award.suffixText : undefined;
                     const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
+                    const isAward = typeof award === 'object' && Boolean(award.isAward);
+                    const isFestival = typeof award === 'object' && (Boolean(award.isFestival) || isAward);
+                    const laurelColor = isAward ? 'text-yellow-600' : 'text-neutral-500';
+                    const linkHoverColor = isAward ? 'hover:text-yellow-500' : 'group-hover:text-white hover:text-yellow-400';
 
                     return (
-                      <li key={i} className="flex items-start gap-5 text-neutral-400 text-base md:text-lg font-light group">
-                        <span className="w-1.5 h-1.5 rounded-full bg-neutral-600 mt-2.5 group-hover:bg-neutral-400 transition-colors"></span>
-                        {suffixText ? (
-                          <span className="leading-snug">
-                            {link ? (
-                              <a 
-                                href={link}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="group-hover:text-white hover:text-yellow-400 hover:underline transition-colors duration-300 cursor-pointer"
-                              >
-                                {text}
-                              </a>
-                            ) : (
-                              <span className="group-hover:text-white transition-colors duration-300">{text}</span>
-                            )}
-                            {' '}
-                            {suffixLink ? (
-                              <a 
-                                href={suffixLink}
-                                target="_blank"
-                                rel="noopener noreferrer"
-                                className="group-hover:text-white hover:text-yellow-400 hover:underline transition-colors duration-300 cursor-pointer"
-                              >
-                                {suffixText}
-                              </a>
-                            ) : (
-                              <span className="group-hover:text-white transition-colors duration-300">{suffixText}</span>
-                            )}
-                          </span>
-                        ) : link ? (
-                          <a 
-                            href={link}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className="group-hover:text-white hover:text-yellow-400 hover:underline transition-colors duration-300 leading-snug cursor-pointer"
-                          >
-                            {text}
-                          </a>
-                        ) : (
-                          <span className="group-hover:text-white transition-colors duration-300 leading-snug">{text}</span>
+                      <li key={i} className={`flex items-start gap-5 ${isAward ? 'text-yellow-600 font-medium' : 'text-neutral-400 font-light'} text-base md:text-lg group`}>
+                        {!isFestival && (
+                          <span className="w-1.5 h-1.5 rounded-full bg-neutral-600 mt-2.5 group-hover:bg-neutral-400 transition-colors"></span>
                         )}
+                        <span className="leading-snug">
+                          {isFestival && (
+                            <LaurelIcon side="left" className={`w-[11px] h-[22px] ${laurelColor} inline-block mr-1 -mt-0.5 align-middle`} />
+                          )}
+                          {suffixText ? (
+                            <>
+                              {link ? (
+                                <a 
+                                  href={link}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className={`${linkHoverColor} hover:underline transition-colors duration-300 cursor-pointer`}
+                                >
+                                  {text}
+                                </a>
+                              ) : (
+                                <span className={isAward ? '' : 'group-hover:text-white transition-colors duration-300'}>{text}</span>
+                              )}
+                              {' '}
+                              {suffixLink ? (
+                                <a 
+                                  href={suffixLink}
+                                  target="_blank"
+                                  rel="noopener noreferrer"
+                                  className={`${linkHoverColor} hover:underline transition-colors duration-300 cursor-pointer`}
+                                >
+                                  {suffixText}
+                                </a>
+                              ) : (
+                                <span className={isAward ? '' : 'group-hover:text-white transition-colors duration-300'}>{suffixText}</span>
+                              )}
+                            </>
+                          ) : link ? (
+                            <a 
+                              href={link}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className={`${linkHoverColor} hover:underline transition-colors duration-300 cursor-pointer`}
+                            >
+                              {text}
+                            </a>
+                          ) : (
+                            <span className={isAward ? '' : 'group-hover:text-white transition-colors duration-300'}>{text}</span>
+                          )}
+                          {isFestival && (
+                            <LaurelIcon side="right" className={`w-[11px] h-[22px] ${laurelColor} inline-block ml-1 -mt-0.5 align-middle`} />
+                          )}
+                        </span>
                       </li>
                     );
                   })}
@@ -182,6 +197,44 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
               </div>
             )}
 
+            {project.credits && project.credits.length > 0 && (
+              <div className="space-y-8">
+                <div className="flex items-center gap-6">
+                  <div className="w-10 h-px bg-yellow-600/40"></div>
+                  <h3 className="text-[10px] uppercase tracking-[0.5em] text-yellow-600 font-black">Credits</h3>
+                </div>
+                <div className="space-y-7 border-t border-white/10 pt-6">
+                  {project.credits.map((section, sIdx) => (
+                    <div key={sIdx} className="space-y-3">
+                      <h4 className="text-[10px] uppercase tracking-[0.3em] text-neutral-500 font-bold">
+                        {section.title}
+                      </h4>
+                      <div className="space-y-2">
+                        {section.groups.map((group, gIdx) => (
+                          <div key={gIdx} className="flex flex-wrap items-baseline gap-x-3.5 gap-y-1 text-[13px] md:text-[14px] leading-relaxed">
+                            {group.map((entry, eIdx) => (
+                              <span key={eIdx} className="inline-flex items-baseline gap-1.5 break-keep">
+                                {entry.role ? (
+                                  <>
+                                    <span className="text-neutral-500 text-[12px] font-normal">{entry.role}</span>
+                                    <span className="text-neutral-200 font-normal">{entry.names}</span>
+                                  </>
+                                ) : (
+                                  <span className="text-neutral-300 text-[12px] font-medium pt-2">{entry.names}</span>
+                                )}
+                                {eIdx < group.length - 1 && (
+                                  <span className="text-neutral-700 ml-2 select-none">·</span>
+                                )}
+                              </span>
+                            ))}
+                          </div>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
 
           </div>
         </div>

@@ -5,6 +5,7 @@ import { Project, ProjectCategory } from '../types';
 import { DIRECTOR_INFO } from '../data';
 import { formatImageUrl } from '../utils/imageHelper';
 import ProjectDetailModal from '../components/ProjectDetailModal';
+import LaurelIcon from '../components/LaurelIcon';
 
 interface ProjectListProps {
   category: ProjectCategory;
@@ -154,19 +155,28 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                         const link = typeof award === 'object' ? award.link : undefined;
                         const suffixText = typeof award === 'object' ? award.suffixText : undefined;
                         const suffixLink = typeof award === 'object' ? award.suffixLink : undefined;
+                        const isAward = typeof award === 'object' && Boolean(award.isAward);
+                        const isFestival = typeof award === 'object' && (Boolean(award.isFestival) || isAward);
+                        const laurelColor = isAward ? 'text-yellow-600' : 'text-neutral-500';
+                        const textColor = isAward ? 'text-yellow-600 font-medium' : 'text-neutral-500';
+                        const linkHoverColor = isAward ? 'hover:text-yellow-500' : 'hover:text-yellow-400';
 
                         return (
-                          <div key={idx} className="flex items-start gap-2">
-                            <i className="fas fa-award text-[8px] text-yellow-600 mt-1"></i>
+                          <div key={idx} className={`flex items-center ${isFestival ? 'gap-0.5' : 'gap-2'} min-w-0`}>
+                            {isFestival ? (
+                              <LaurelIcon side="left" className={`w-[7px] h-3.5 ${laurelColor} flex-shrink-0`} />
+                            ) : (
+                              <i className="fas fa-award text-[8px] text-yellow-600 flex-shrink-0"></i>
+                            )}
                             {suffixText ? (
-                              <p className="text-[9px] md:text-[10px] text-neutral-500 leading-tight italic line-clamp-1">
+                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-tight italic truncate`}>
                                 {link ? (
                                   <a
                                     href={link}
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={(e) => e.stopPropagation()}
-                                    className="hover:text-yellow-400 hover:underline cursor-pointer transition-colors"
+                                    className={`${linkHoverColor} hover:underline cursor-pointer transition-colors`}
                                   >
                                     {text}
                                   </a>
@@ -180,7 +190,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                                     target="_blank"
                                     rel="noopener noreferrer"
                                     onClick={(e) => e.stopPropagation()}
-                                    className="hover:text-yellow-400 hover:underline cursor-pointer transition-colors"
+                                    className={`${linkHoverColor} hover:underline cursor-pointer transition-colors`}
                                   >
                                     {suffixText}
                                   </a>
@@ -194,14 +204,17 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={(e) => e.stopPropagation()}
-                                className="text-[9px] md:text-[10px] text-neutral-500 hover:text-yellow-400 hover:underline leading-tight italic line-clamp-1 cursor-pointer transition-colors"
+                                className={`text-[9px] md:text-[10px] ${textColor} ${linkHoverColor} hover:underline leading-tight italic truncate cursor-pointer transition-colors`}
                               >
                                 {text}
                               </a>
                             ) : (
-                              <p className="text-[9px] md:text-[10px] text-neutral-500 leading-tight italic line-clamp-1">
+                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-tight italic truncate`}>
                                 {text}
                               </p>
+                            )}
+                            {isFestival && (
+                              <LaurelIcon side="right" className={`w-[7px] h-3.5 ${laurelColor} flex-shrink-0`} />
                             )}
                           </div>
                         );

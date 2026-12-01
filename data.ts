@@ -38,10 +38,10 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/1AyMsoQZoAKnIG3zZIWEY4vngCHZoczkx/view?usp=sharing',
     synopsis: `자살을 결심한 작가, 죽기 전 마지막으로 유서를 쓰려는데 첫 문장부터 마음에 들지 않는다. 고치고 또 고치고... 끝없이 유서를 퇴고하게 되는데...`,
     awardsList: [
+      { text: '제 16회 충무로단편독립영화제 편집상', link: 'https://m.cafe.daum.net/CYSFF/AOBf/546', isFestival: true, isAward: true },
+      { text: '제 6회 머내마을영화제 청년 감독 부문', link: 'https://www.instagram.com/p/DcBfLjVHaoq/?img_index=1', isFestival: true },
+      { text: '제15회 프랑크푸르트 한국영화제(독일)', link: 'https://www.instagram.com/p/Ddyc8jWCD2y/?img_index=2', isFestival: true },
       { text: '배우의 감독 프로젝트 시즌 2 제작지원작', link: 'https://www.instagram.com/p/DONatMpEab5/?img_index=1' },
-      { text: '제 6회 머내마을영화제 청년 감독 부문', link: 'https://www.instagram.com/p/DcBfLjVHaoq/?img_index=1' },
-      { text: '제15회 프랑크푸르트 한국영화제(독일)', link: 'https://www.instagram.com/p/Ddyc8jWCD2y/?img_index=2' },
-      { text: '제 16회 충무로단편독립영화제 편집상', link: 'https://m.cafe.daum.net/CYSFF/AOBf/546' },
       { text: '샌딩유 우주비행 배급지원선정작', link: 'https://www.instagram.com/p/DYjpIBniYA-/?img_index=4' }
     ],
     stillPhotos: [
@@ -61,6 +61,76 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1Fv9l5fvCRK16hYwApIM9bRYsB9YTXz-R/view?usp=sharing',
       'https://drive.google.com/file/d/1VBihTkPyUCtZHFjxIq0SU3FObiCzBTuu/view?usp=sharing',
       'https://drive.google.com/file/d/1XbK1ekg7BnAcuOPUE1rMXooabrgEZID9/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '남자', names: '이종환' }
+          ],
+          [
+            { role: '배달원', names: '설주하' },
+            { role: '엄마', names: '박주예' }
+          ],
+          [
+            { role: '관객들', names: '남궁건, 이시영, 박예나, 박민영, 한도협, 진성준, 김나연, 고건호, 서준규, 박소윤, 김주환' }
+          ]
+        ]
+      },
+      {
+        title: '만든사람들',
+        groups: [
+          [
+            { role: '제작', names: '614 프로젝트' }
+          ],
+          [
+            { role: '각본/감독', names: '남궁건' },
+            { role: '조감독', names: '이시영' },
+            { role: '스크립터', names: '설주하' }
+          ],
+          [
+            { role: '프로듀서', names: '한도협' },
+            { role: '제작부', names: '진성준' }
+          ],
+          [
+            { role: '촬영', names: '고은지' },
+            { role: '촬영부', names: '김나연' }
+          ],
+          [
+            { role: '조명감독', names: '고건호' },
+            { role: '조명부', names: '서준규' }
+          ],
+          [
+            { role: '동시녹음', names: '이신희' }
+          ],
+          [
+            { role: '미술', names: '이영인, 박소윤' },
+            { role: '헤메', names: '최미선' }
+          ],
+          [
+            { role: '메이킹', names: '차정한' }
+          ],
+          [
+            { role: '음악', names: '강민호' },
+            { role: '믹싱', names: '강민석' }
+          ],
+          [
+            { role: '색보정', names: '고은지' },
+            { role: '컬러슈퍼바이저', names: '박민영' }
+          ],
+          [
+            { role: '제작지원', names: '614 프로젝트' }
+          ],
+          [
+            { names: '‘배우의 감독’ 단편영화 제작지원 프로젝트 시즌 2' }
+          ],
+          [
+            { role: '프로젝트 매니저', names: '장재원' },
+            { role: '프로젝트팀', names: '이연주, 설주하, 이종환, 한도협' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -87,6 +157,32 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1MzrE5Zjs3i4EyqIjMhUNNiOtF7d8HGo4/view?usp=sharing',
       'https://drive.google.com/file/d/1WJNZmkA2IHRdvk9zmiwpxyd1KdSZUXwe/view?usp=sharing',
       'https://drive.google.com/file/d/1zUd4Mtifpsa9f-BrlN7BxDMAUVSSTQ9m/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '주연배우', names: '원지윤, 차재근' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '연출', names: '남궁건' }
+          ],
+          [
+            { role: '촬영', names: '장석현' },
+            { role: '조명', names: '김수정' }
+          ],
+          [
+            { role: '조감독/미술', names: '정수정' },
+            { role: '동시녹음', names: '이진석' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -105,14 +201,14 @@ export const PROJECTS: Project[] = [
     synopsis: `어릴적 아버지의 폭력으로 집을 나온 이후, 공황장애를 얻게 된 현수. 
 20년만에 누나의 부탁으로 치매에 걸린 아버지를 돌보게 된다.`,
     awardsList: [
-      { text: '24년 명필름 단편스쿨 수료작', link: 'https://www.instagram.com/p/DEE5K6PP5_8/?img_index=2' },
-      { text: '제 3회 UFO 영화제 초청상영', link: 'https://www.instagram.com/p/DRJUAyyicC7/?img_index=2' },
-      { text: '제 4회 경기도예술영화제 대상', link: 'https://www.yjb0802.com/news/articleView.html?idxno=54461' },
-      { text: '2026 팔마·바사스 국제 단편 영화제 U-NEXT SELECTION' },
-      { text: '제 36회 유바리국제판타스틱영화제 국제단편경쟁', link: 'https://www.yubari-fanta.com/film/panic-disorder' },
-      { text: '제 13회 목포국도1호선독립영화제 단편경쟁', link: 'https://nr1iff.com/filmdetail/장애물넘기/아부지' },
-      { text: '나스 쇼트 필름페스티벌-나스어워드 2026', link: 'https://filmfest.nasu-fc.com/?pro=「父ちゃん」', suffixText: '최우수상', suffixLink: 'https://www.instagram.com/p/Dfv01lqH-NL/?img_index=2' },
-      { text: '제18회 후쿠오카 인디펜던트 영화제 2026 경쟁 부문 (배우상, 작품상 노미네이트)', link: 'https://fidff.com/2026_films/competition/4929/' }
+      { text: '제 4회 경기도예술영화제 대상', link: 'https://www.yjb0802.com/news/articleView.html?idxno=54461', isFestival: true, isAward: true },
+      { text: '나스 쇼트 필름페스티벌-나스어워드 2026', link: 'https://filmfest.nasu-fc.com/?pro=「父ちゃん」', suffixText: '최우수상', suffixLink: 'https://www.instagram.com/p/Dfv01lqH-NL/?img_index=2', isFestival: true, isAward: true },
+      { text: '제18회 후쿠오카 인디펜던트 영화제 2026 경쟁 부문 (배우상, 작품상 노미네이트)', link: 'https://fidff.com/2026_films/competition/4929/', isFestival: true },
+      { text: '제 3회 UFO 영화제 초청상영', link: 'https://www.instagram.com/p/DRJUAyyicC7/?img_index=2', isFestival: true },
+      { text: '2026 팔마·바사스 국제 단편 영화제 U-NEXT SELECTION', isFestival: true },
+      { text: '제 36회 유바리국제판타스틱영화제 국제단편경쟁', link: 'https://www.yubari-fanta.com/film/panic-disorder', isFestival: true },
+      { text: '제 13회 목포국도1호선독립영화제 단편경쟁', link: 'https://nr1iff.com/filmdetail/장애물넘기/아부지', isFestival: true },
+      { text: '24년 명필름 단편스쿨 수료작', link: 'https://www.instagram.com/p/DEE5K6PP5_8/?img_index=2' }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/1UQ7MLFAol5oGzx194FkiwXu9iDBbgU8D/view?usp=sharing',
@@ -130,6 +226,53 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1bm4drWLGcGmxZ9GOSBvZtBCVmB8FEbHs/view?usp=sharing',
       'https://drive.google.com/file/d/1wPG19lKi8wxDh6gbnY98CoqM86nuJekI/view?usp=sharing',
       'https://drive.google.com/file/d/1dgZXTs7EnCD6rE-lk2uQqDLdg4r1kVs9/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '준식', names: '임형태' },
+            { role: '현수', names: '장준휘' },
+            { role: '진숙', names: '안도경' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '감독', names: '남궁건' }
+          ],
+          [
+            { role: '촬감', names: '고은지' },
+            { role: '포커스', names: '김도현' },
+            { role: '촬조팀', names: '이동현' }
+          ],
+          [
+            { role: '조명', names: '오지식' }
+          ],
+          [
+            { role: '라인피디', names: '김주환' },
+            { role: '제작부', names: '정의산' }
+          ],
+          [
+            { role: '조연출', names: '박민영' },
+            { role: '슬레이트', names: '남진우' },
+            { role: '스크립터', names: '김혜영' }
+          ],
+          [
+            { role: '사운드', names: '황민하' }
+          ],
+          [
+            { role: '미술감독', names: '이영인' },
+            { role: '미술부', names: '고영찬' }
+          ],
+          [
+            { role: '헤메/특수분장', names: '최미선' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -146,8 +289,8 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/18HQGrUhARjK7UTVnQyRi2GKvLzFY3KhX/view?usp=share_link',
     synopsis: "AI가 탑재된 전투기 조종사 노아 브릭스는 기체 이상으로 도심 추락 위기에 처한다. 수백 명의 민간인을 살리기 위해, AI가 그의 희생을 요구한다",
     awardsList: [
-      { text: '제 5회 금천패션영화제 경쟁작', link: 'https://gcfff.or.kr/2025/?p=0403&sec=A9&q=422' },
-      { text: '제 3회 죽서 AI 영화제 장려상 수상' }
+      { text: '제 5회 금천패션영화제 경쟁작', link: 'https://gcfff.or.kr/2025/?p=0403&sec=A9&q=422', isFestival: true },
+      { text: '제 3회 죽서 AI 영화제 장려상 수상', isFestival: true, isAward: true }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/18XM-ALuwdvh2NpLgHBSCMHolS9Gw8T_j/view?usp=sharing',
@@ -157,6 +300,32 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1gOMlDTNqNwf7GOvtH9z69dgUIZp4Qa77/view?usp=sharing',
       'https://drive.google.com/file/d/1ThTRT9esldS8L8aeTzd-Zz-FOq9kWqkm/view?usp=sharing',
       'https://drive.google.com/file/d/1M_QaLkcfvPrS2nxfNRD8MVimuirUCXEm/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '브릭스 목소리', names: '박현' },
+            { role: 'AI 목소리', names: '노수빈' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' }
+          ],
+          [
+            { role: 'AI 아티스트', names: '양고운, 박현, 노수빈, 남궁건' }
+          ],
+          [
+            { role: '음악', names: '손희정' },
+            { role: '편집', names: '남궁건' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -188,6 +357,23 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1CEduH-qWxZi86N-2JgTAVe-eYSphC23j/view?usp=sharing',
       'https://drive.google.com/file/d/1JA6SqjQJPWoBBEXTc5_0p-T6aIj54lRo/view?usp=sharing',
       'https://drive.google.com/file/d/1qUOs26LH6m_SCcFNftm-I9j3oESoYnGc/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' }
+          ],
+          [
+            { role: 'AI 아티스트', names: '이다빈, 김성윤, 신애리' }
+          ],
+          [
+            { role: '음악 및 사운드 디자인', names: '손희정' },
+            { role: '편집', names: '남궁건' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -207,10 +393,10 @@ export const PROJECTS: Project[] = [
 지애는 아버지의 무덤 앞에서 탭 댄스를 추려고 한다. 
 도애는 그런 언니가 미쳤다고만 생각했다.`,
     awardsList: [
+      { text: '24년 11회 목포국도1호선독립영화제 도움닫기 작품상', link: 'https://www.instagram.com/p/C-XksNshhud/?img_index=1', isFestival: true, isAward: true },
+      { text: '2024 김해시민영화제 초청상영', link: 'https://blog.naver.com/cornertheate/223632946096', isFestival: true },
+      { text: '제 1회 느림독립영화제 입상', link: 'https://www.instagram.com/p/DOoHJX_k4Gk/', isFestival: true, isAward: true },
       { text: '경기갭이어프로그램 지원작' },
-      { text: '24년 11회 목포국도1호선독립영화제 도움닫기 작품상', link: 'https://www.instagram.com/p/C-XksNshhud/?img_index=1' },
-      { text: '2024 김해시민영화제 초청상영', link: 'https://blog.naver.com/cornertheate/223632946096' },
-      { text: '제 1회 느림독립영화제 입상', link: 'https://www.instagram.com/p/DOoHJX_k4Gk/' },
       { text: '씨네필 매거진 리뷰 기사', link: 'http://www.cinephile.kr/news/articleView.html?idxno=571' }
     ],
     stillPhotos: [
@@ -222,6 +408,69 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1NONP4-3rPPETu9zHN4Ctz8VqnFV2DKAe/view?usp=sharing',
       'https://drive.google.com/file/d/1lL988NrBTZ6wSwarfRijFwWIKLf-V32Q/view?usp=sharing',
       'https://drive.google.com/file/d/1Mc2UU9o0gbQ23dVuEgFfSSMk9HKwjF2_/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '도애', names: '정세현' },
+            { role: '지애', names: '표지은' },
+            { role: '아빠', names: '이시영' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' }
+          ],
+          [
+            { role: '피디', names: '강경필' },
+            { role: '라인피디', names: '이시영' },
+            { role: '제작부', names: '김성신' }
+          ],
+          [
+            { role: '조연출', names: '김수빈' },
+            { role: '스크립터', names: '김지현' },
+            { role: '연출부', names: '정재희, 이영인' }
+          ],
+          [
+            { role: '촬영', names: '주황룡' },
+            { role: '촬영팀', names: '김진혁, 김민성, 장아현' }
+          ],
+          [
+            { role: '조명', names: '윤찬우' },
+            { role: '조명팀', names: '고건호' }
+          ],
+          [
+            { role: '동시녹음', names: '황민하' }
+          ],
+          [
+            { role: '미술 감독', names: '이채린 [램레이드]' },
+            { role: '아트 퍼실레이터', names: '한주예슬 [램레이드]' }
+          ],
+          [
+            { role: '의상', names: '박희원' },
+            { role: '헤어메이크업/특수분장', names: '최미선' }
+          ],
+          [
+            { role: '음악', names: '손희정' },
+            { role: '믹싱', names: '강민석, 김현준' }
+          ],
+          [
+            { role: '색보정', names: '윤민우' },
+            { role: '편집', names: '남궁건' }
+          ],
+          [
+            { role: '장소 협조', names: '불광사' }
+          ],
+          [
+            { role: '제작지원', names: '경기 청년 갭이어 프로그램, 청계자유발도르프학교' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -269,6 +518,62 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1uw2ZVLyeXbGeDbR9yfADuhkYUeqbMBZn/view?usp=sharing',
       'https://drive.google.com/file/d/1jv05xlAN6gUnbFh3IHUNLL1OnMyot3gn/view?usp=sharing',
       'https://drive.google.com/file/d/1E2uvJ8kb2pUJy6VKZFDN84_IQ-dMpXJ_/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '세영', names: '한가람' },
+            { role: '이서', names: '박지원' },
+            { role: '동우', names: '박현' }
+          ],
+          [
+            { role: '해주', names: '박예나' },
+            { role: '두영', names: '김남우' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '제작', names: '프로젝트 백백백' }
+          ],
+          [
+            {
+              role: '“백만원으로, 백일동안, 백분짜리 장편영화 만들기”',
+              names: '남궁건, 박지원, 한가람, 박현, 박예나, 강경필, 고영찬, 정석원, 김성신, 김효신'
+            }
+          ],
+          [
+            { role: '각본/감독', names: '남궁건' },
+            { role: '촬영', names: '남궁건' }
+          ],
+          [
+            { role: '프로듀서', names: '강경필' },
+            { role: '제작부', names: '고영찬, 정석원' }
+          ],
+          [
+            { role: '다큐멘터리', names: '김성신, 김효신' },
+            { role: '현장지원', names: '이원찬, 강정국, 안나영' }
+          ],
+          [
+            { role: '이서 의상 디자인', names: '박지원' },
+            { role: '이서 의상 제작 어드바이스', names: '고영희' },
+            { role: '이서 의상 제작', names: '박희원' }
+          ],
+          [
+            { role: '음악', names: '강민호' },
+            { role: 'ADR', names: '강민호' },
+            { role: '믹싱', names: '홍택현' }
+          ],
+          [
+            { role: '편집', names: '윤민우' },
+            { role: 'DI', names: '윤민우' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -292,6 +597,64 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1LiUH-Ho70FZizWcqRjomh4S3Pme7hKAc/view?usp=sharing',
       'https://drive.google.com/file/d/1tJZHYQKDIBpiX-nZ4QlW2hevm2K1iJvS/view?usp=sharing',
       'https://drive.google.com/file/d/1jKXHJMD1vS-2zoywmZzpiOUDYSkMneBI/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '이수', names: '박현' },
+            { role: '선제', names: '박예나' }
+          ],
+          [
+            { role: '주희', names: '김경연' },
+            { role: '우진', names: '신준원' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' },
+            { role: '조연출', names: '강정국' },
+            { role: '스크립터', names: '안나영' }
+          ],
+          [
+            { role: '프로듀서', names: '이시영' },
+            { role: '제작부', names: '강규현' }
+          ],
+          [
+            { role: '촬영', names: '송진욱' },
+            { role: '촬영부', names: 'FARNAZ' }
+          ],
+          [
+            { role: '동시녹음', names: '한상진' }
+          ],
+          [
+            { role: '음악', names: '최윤신' },
+            { role: '편집/DI', names: '남궁건' }
+          ],
+          [
+            { role: '메이킹', names: '신나무, 한가람' }
+          ],
+          [
+            { role: '장소제공', names: '(주)봄봄유통, 블루몽드' }
+          ],
+          [
+            { role: '감사한분들', names: '고영찬, 김지훈, 이범규, 장재원' }
+          ],
+          [
+            { role: '후원', names: '권순식, 남궁경, 남궁미, 남궁정, 백영화, 이시영, 황의순' }
+          ],
+          [
+            { names: '한겨례 단편영화 만들기 4기 · 안에서부터, 밖으로부터' }
+          ],
+          [
+            { role: '지도스승', names: '차성덕' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -307,13 +670,32 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/1Qmrz_eNzzbmU2h92oWDdVV-2Vin8TCJd/view?usp=share_link',
     synopsis: "남자는 여자를 사랑했다. 그녀가 AI라는 사실을 알기 전까지는.",
     awardsList: [
-      '2023 볼리 공모전 특별상 수상작'
+      { text: '2023 볼리 공모전 특별상 수상작', isFestival: true, isAward: true }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/16Oyx0pRvC_zgGrf9BMAAzoJ5Kzjn68g9/view?usp=sharing',
       'https://drive.google.com/file/d/1-_1GxhGPhr8rhUkDR-O560GJcFyMKau2/view?usp=sharing',
       'https://drive.google.com/file/d/1aqTjXKxc7VwWq4dSxijaq1ReKYu1O-Z0/view?usp=sharing',
       'https://drive.google.com/file/d/1wttWdvt-rbNxUROzcXVhsd6VTGUkgSYf/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '여자', names: '오토하(클로바더빙)' },
+            { role: '남자', names: '다이키(클로바더빙)' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독/촬영/편집', names: '남궁건' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -335,6 +717,46 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1zs4_w8RdgGx8Fhe6GGcLGd0TKncucpbN/view?usp=sharing',
       'https://drive.google.com/file/d/15CPb0N8cBBFRCqMCM50DsqaTXH0MNz2I/view?usp=sharing',
       'https://drive.google.com/file/d/1w7ny78dpkPIlu60sax7WxrS7fuAJKOPV/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '수현', names: '김민재' },
+            { role: '작가', names: '김세진' },
+            { role: '정훈', names: '이경민' }
+          ],
+          [
+            { role: '혜윤', names: '정하영' },
+            { role: '감독', names: '김익태' },
+            { role: '스탭', names: '신준원' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '감독', names: '남궁건' },
+            { role: '각본', names: '송진욱' },
+            { role: '조연출', names: '한가람' }
+          ],
+          [
+            { role: '촬영', names: '유형준' },
+            { role: '동시녹음', names: '김다정' }
+          ],
+          [
+            { role: '장소제공', names: '아이엠 연기학원, 원하프 라운지 펍' }
+          ],
+          [
+            { role: '장비지원', names: '파주타이포그라피, 480p렌탈, CN렌탈' }
+          ],
+          [
+            { role: '각본 자문', names: '이영인, 김채리, 허다희' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -363,6 +785,55 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1IUxImeECfSNfHDr5rDKVlFSEJpdrYnqj/view?usp=sharing',
       'https://drive.google.com/file/d/1_IMUTya6Zivf7B86LC_uZEMSxuk5K5Cf/view?usp=sharing',
       'https://drive.google.com/file/d/1EjteuDYGyOW_HAly4T8U2CGPmKm7ybw2/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '현', names: '박현' },
+            { role: '선우', names: '박예나' }
+          ],
+          [
+            { role: '가람', names: '한가람' },
+            { role: '편집장', names: '고경이' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' },
+            { role: '조연출/스크립터', names: '강경필' }
+          ],
+          [
+            { role: '투자', names: '고영찬, 백영화, 모빌리파파' }
+          ],
+          [
+            { role: '촬영감독', names: '김지현, 남궁건' },
+            { role: '촬영지원', names: '박채린' }
+          ],
+          [
+            { role: '동시녹음', names: '한상진, 김성신, 최종헌' }
+          ],
+          [
+            { role: '음악감독', names: '강민호' },
+            { role: '사운드믹싱', names: '강민호' }
+          ],
+          [
+            { role: '편집', names: '남궁건, 송진욱' }
+          ],
+          [
+            { role: '스토리보드작가', names: '강민서, 송진욱' },
+            { role: '포스터디자인', names: '강민서' },
+            { role: '손글씨', names: '고동균' }
+          ],
+          [
+            { role: '장소제공', names: '김성신, 김진수, 참방, 청계장애인주간보호시설' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -387,6 +858,36 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/134euyFwfvYNuJIbnLmRZGT46iaK5kRql/view?usp=sharing',
       'https://drive.google.com/file/d/1ZGHuKi3vceonaekDu50iBsqApuXTpKnH/view?usp=sharing',
       'https://drive.google.com/file/d/1aQOviLrouy69Hgj6h_hbfTPfzkcrCl9v/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '연수', names: '송진욱' },
+            { role: '수연', names: '한가람' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '제작', names: '집단적 독재' }
+          ],
+          [
+            { role: '각본/감독', names: '남궁건' }
+          ],
+          [
+            { role: '촬영', names: '장윤선, 남궁건, 송진욱' },
+            { role: '사운드', names: '한상진' }
+          ],
+          [
+            { role: '편집', names: '남궁건' },
+            { role: '색보정', names: '강민서, 남궁건' }
+          ]
+        ]
+      }
     ]
   },
 
@@ -405,8 +906,8 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/18HQGrUhARjK7UTVnQyRi2GKvLzFY3KhX/view?usp=share_link',
     synopsis: "AI가 탑재된 전투기 조종사 노아 브릭스는 기체 이상으로 도심 추락 위기에 처한다.",
     awardsList: [
-      { text: '제 5회 금천패션영화제 경쟁작', link: 'https://gcfff.or.kr/2025/?p=0403&sec=A9&q=422' },
-      { text: '제 3회 죽서 AI 영화제 장려상 수상' }
+      { text: '제 5회 금천패션영화제 경쟁작', link: 'https://gcfff.or.kr/2025/?p=0403&sec=A9&q=422', isFestival: true },
+      { text: '제 3회 죽서 AI 영화제 장려상 수상', isFestival: true, isAward: true }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/18XM-ALuwdvh2NpLgHBSCMHolS9Gw8T_j/view?usp=sharing',
@@ -416,6 +917,32 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1gOMlDTNqNwf7GOvtH9z69dgUIZp4Qa77/view?usp=sharing',
       'https://drive.google.com/file/d/1ThTRT9esldS8L8aeTzd-Zz-FOq9kWqkm/view?usp=sharing',
       'https://drive.google.com/file/d/1M_QaLkcfvPrS2nxfNRD8MVimuirUCXEm/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '브릭스 목소리', names: '박현' },
+            { role: 'AI 목소리', names: '노수빈' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' }
+          ],
+          [
+            { role: 'AI 아티스트', names: '양고운, 박현, 노수빈, 남궁건' }
+          ],
+          [
+            { role: '음악', names: '손희정' },
+            { role: '편집', names: '남궁건' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -447,6 +974,23 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1CEduH-qWxZi86N-2JgTAVe-eYSphC23j/view?usp=sharing',
       'https://drive.google.com/file/d/1JA6SqjQJPWoBBEXTc5_0p-T6aIj54lRo/view?usp=sharing',
       'https://drive.google.com/file/d/1qUOs26LH6m_SCcFNftm-I9j3oESoYnGc/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독', names: '남궁건' }
+          ],
+          [
+            { role: 'AI 아티스트', names: '이다빈, 김성윤, 신애리' }
+          ],
+          [
+            { role: '음악 및 사운드 디자인', names: '손희정' },
+            { role: '편집', names: '남궁건' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -462,13 +1006,32 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/1Qmrz_eNzzbmU2h92oWDdVV-2Vin8TCJd/view?usp=share_link',
     synopsis: "남자는 여자를 사랑했다. 그녀가 AI라는 사실을 알기 전까지는.",
     awardsList: [
-      '2023 볼리 공모전 특별상 수상작'
+      { text: '2023 볼리 공모전 특별상 수상작', isFestival: true, isAward: true }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/16Oyx0pRvC_zgGrf9BMAAzoJ5Kzjn68g9/view?usp=sharing',
       'https://drive.google.com/file/d/1-_1GxhGPhr8rhUkDR-O560GJcFyMKau2/view?usp=sharing',
       'https://drive.google.com/file/d/1aqTjXKxc7VwWq4dSxijaq1ReKYu1O-Z0/view?usp=sharing',
       'https://drive.google.com/file/d/1wttWdvt-rbNxUROzcXVhsd6VTGUkgSYf/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '여자', names: '오토하(클로바더빙)' },
+            { role: '남자', names: '다이키(클로바더빙)' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '각본/감독/촬영/편집', names: '남궁건' }
+          ]
+        ]
+      }
     ]
   },
 
@@ -518,6 +1081,62 @@ export const PROJECTS: Project[] = [
       'https://drive.google.com/file/d/1uw2ZVLyeXbGeDbR9yfADuhkYUeqbMBZn/view?usp=sharing',
       'https://drive.google.com/file/d/1jv05xlAN6gUnbFh3IHUNLL1OnMyot3gn/view?usp=sharing',
       'https://drive.google.com/file/d/1E2uvJ8kb2pUJy6VKZFDN84_IQ-dMpXJ_/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '세영', names: '한가람' },
+            { role: '이서', names: '박지원' },
+            { role: '동우', names: '박현' }
+          ],
+          [
+            { role: '해주', names: '박예나' },
+            { role: '두영', names: '김남우' }
+          ]
+        ]
+      },
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '제작', names: '프로젝트 백백백' }
+          ],
+          [
+            {
+              role: '“백만원으로, 백일동안, 백분짜리 장편영화 만들기”',
+              names: '남궁건, 박지원, 한가람, 박현, 박예나, 강경필, 고영찬, 정석원, 김성신, 김효신'
+            }
+          ],
+          [
+            { role: '각본/감독', names: '남궁건' },
+            { role: '촬영', names: '남궁건' }
+          ],
+          [
+            { role: '프로듀서', names: '강경필' },
+            { role: '제작부', names: '고영찬, 정석원' }
+          ],
+          [
+            { role: '다큐멘터리', names: '김성신, 김효신' },
+            { role: '현장지원', names: '이원찬, 강정국, 안나영' }
+          ],
+          [
+            { role: '이서 의상 디자인', names: '박지원' },
+            { role: '이서 의상 제작 어드바이스', names: '고영희' },
+            { role: '이서 의상 제작', names: '박희원' }
+          ],
+          [
+            { role: '음악', names: '강민호' },
+            { role: 'ADR', names: '강민호' },
+            { role: '믹싱', names: '홍택현' }
+          ],
+          [
+            { role: '편집', names: '윤민우' },
+            { role: 'DI', names: '윤민우' }
+          ]
+        ]
+      }
     ]
   },
   {
@@ -556,8 +1175,8 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/1GgH61ISIMKwoy3bGsVWxOLQyEwd0DFb-/view?usp=share_link',
     synopsis: '사람의 운명을 파괴하는 살인자, 사람의 운명을 예측하는 역술가. 정체를 숨긴 두 사람이 철학관에서 만난다. 경찰의 신분으로 위장한 살인자, 살인 사건을 목격한 역술가, 두 사람의 극적인 조우에서 살아남을 사람은 누구인가.',
     awardsList: [
-      '제 28회 부천국제판타스틱영화제 단편경쟁',
-      '제 23회 피렌체한국영화제 Shorts부문 상영작'
+      { text: '제 28회 부천국제판타스틱영화제 단편경쟁', isFestival: true },
+      { text: '제 23회 피렌체한국영화제 Shorts부문 상영작', isFestival: true }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/1sug-Faa5rQb53mJYbiYTfkaBxzcF4xd-/view?usp=sharing',
@@ -584,7 +1203,7 @@ export const PROJECTS: Project[] = [
     posterUrl: 'https://drive.google.com/file/d/1rohO2hM-ei7WONN9R8-IlJsQWNW67BuX/view?usp=share_link',
     synopsis: '바깥의 소리로부터 멀어지고 싶었던 지온이 해수를 만나게 되면서, 진정으로 필요한 소리에 대해 깨닫게 되는 이야기',
     awardsList: [
-      '2025 완주 아동권리영화제 우수상 수상'
+      { text: '2025 완주 아동권리영화제 우수상 수상', isFestival: true, isAward: true }
     ],
     stillPhotos: [
       'https://drive.google.com/file/d/14Jj_hWypFUk5fOFsPDbv3csb5Cbq4Lz9/view?usp=sharing',
@@ -647,7 +1266,7 @@ export const PROJECTS: Project[] = [
     title: '방문',
     year: '2025',
     role: 'Assistant Director',
-    awardsList: ['CJENM&영상원 30주년 기념', '2025 부산국제영화제 Community Biff']
+    awardsList: [{ text: '2025 부산국제영화제 Community Biff', isFestival: true }, 'CJENM&영상원 30주년 기념']
   },
   {
     id: 'p2',
@@ -655,7 +1274,7 @@ export const PROJECTS: Project[] = [
     title: '내남자의 브래지어',
     year: '2024',
     role: 'Assistant Director',
-    awardsList: ['2024 부산국제영화제 Community Biff']
+    awardsList: [{ text: '2024 부산국제영화제 Community Biff', isFestival: true }]
   },
   {
     id: 'p5',
@@ -664,7 +1283,7 @@ export const PROJECTS: Project[] = [
     year: '2023',
     role: 'Producer',
     genre: 'SF, Drama',
-    awardsList: ['제 28회 부산국제영화제 단편경쟁']
+    awardsList: [{ text: '제 28회 부산국제영화제 단편경쟁', isFestival: true }]
   },
   {
     id: 'p3',
@@ -672,7 +1291,7 @@ export const PROJECTS: Project[] = [
     title: '죽고 싶다 죽이고 싶다',
     year: '2023',
     role: 'Producer',
-    awardsList: ['2024 판타지아국제영화제']
+    awardsList: [{ text: '2024 판타지아국제영화제', isFestival: true }]
   },
   {
     id: 'p4',
@@ -681,6 +1300,6 @@ export const PROJECTS: Project[] = [
     year: '2019',
     role: 'Assistant Director',
     genre: 'Drama',
-    awardsList: ['제 45회 서울독립영화제 단편경쟁']
+    awardsList: [{ text: '제 45회 서울독립영화제 단편경쟁', isFestival: true }]
   }
 ];

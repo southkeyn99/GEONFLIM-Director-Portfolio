@@ -12,6 +12,18 @@ export interface AwardItem {
   link?: string;
   suffixText?: string;
   suffixLink?: string;
+  isFestival?: boolean;
+  isAward?: boolean;
+}
+
+export interface CreditEntry {
+  role?: string;
+  names: string;
+}
+
+export interface CreditSection {
+  title: string;
+  groups: CreditEntry[][];
 }
 
 export interface Project {
@@ -35,6 +47,7 @@ export interface Project {
   aspectRatio?: string;
   videoUrl?: string;
   videoPosterUrl?: string;
+  credits?: CreditSection[];
 }
 
 export interface DirectorInfo {
