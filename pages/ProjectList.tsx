@@ -1,11 +1,12 @@
 
 import React, { useState, useEffect } from 'react';
 import { useSearchParams } from 'react-router-dom';
-import { Project, ProjectCategory } from '../types';
+import { Project, ProjectCategory, AwardItem } from '../types';
 import { DIRECTOR_INFO } from '../data';
 import { formatImageUrl } from '../utils/imageHelper';
 import ProjectDetailModal from '../components/ProjectDetailModal';
 import LaurelIcon from '../components/LaurelIcon';
+import FestivalAwardBadge from '../components/FestivalAwardBadge';
 
 interface ProjectListProps {
   category: ProjectCategory;
@@ -114,6 +115,23 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                         {project.synopsis || project.description}
                       </p>
                     )}
+
+                    {(() => {
+                      const wonAwards = (project.awardsList || []).filter(
+                        (award): award is AwardItem => typeof award === 'object' && Boolean(award.isAward)
+                      );
+                      if (wonAwards.length === 0) return null;
+                      return (
+                        <>
+                          <div className="w-6 h-[1px] bg-white/20 mx-auto"></div>
+                          <div className="flex flex-col items-center gap-3">
+                            {wonAwards.map((award, idx) => (
+                              <FestivalAwardBadge key={idx} award={award} />
+                            ))}
+                          </div>
+                        </>
+                      );
+                    })()}
 
                     {isCommercial && (
                       <div className="pt-2">

@@ -1,10 +1,11 @@
 
 import React, { useState, useEffect } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
-import { Project, DirectorInfo, ProjectCategory } from '../types';
+import { Project, DirectorInfo, ProjectCategory, AwardItem } from '../types';
 import { formatImageUrl } from '../utils/imageHelper';
 import ProjectDetailModal from '../components/ProjectDetailModal';
 import LaurelIcon from '../components/LaurelIcon';
+import FestivalAwardBadge from '../components/FestivalAwardBadge';
 
 interface HomeProps {
   projects: Project[];
@@ -326,6 +327,23 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                           {project.synopsis}
                         </p>
                       )}
+
+                      {(() => {
+                        const wonAwards = (project.awardsList || []).filter(
+                          (award): award is AwardItem => typeof award === 'object' && Boolean(award.isAward)
+                        );
+                        if (wonAwards.length === 0) return null;
+                        return (
+                          <>
+                            <div className="w-6 h-[1px] bg-white/20 mx-auto"></div>
+                            <div className="flex flex-col items-center gap-3">
+                              {wonAwards.map((award, idx) => (
+                                <FestivalAwardBadge key={idx} award={award} />
+                              ))}
+                            </div>
+                          </>
+                        );
+                      })()}
                     </div>
                   </div>
                 </div>
