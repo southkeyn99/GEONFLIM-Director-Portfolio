@@ -25,6 +25,54 @@ export const DIRECTOR_INFO = {
 export const PROJECTS: Project[] = [
   // --- DIRECTING ---
   {
+    id: 'd13',
+    category: ProjectCategory.DIRECTING,
+    title: '고래의 노래',
+    titleEn: 'The Whale Song',
+    year: '2026',
+    role: 'Director',
+    isAI: true,
+    genre: 'Drama, Fantasy',
+    runtime: '8min 15sec',
+    posterUrl: 'https://drive.google.com/file/d/19-VXTL3ihgmEw9PyuMQdeiCceCYxAPTV/view?usp=sharing',
+    synopsis: `심해 조난 사고에서 고래의 노래에 이끌려 기적적으로 생환한 다이버가, 평생 그 소리를 그리워하며 찾아헤매다 생의 마지막 순간 고래의 주파수와 공명하며 숨을 거두는 이야기.`,
+    stillPhotos: [
+      'https://drive.google.com/file/d/1juZkdTzoXtYXWkkt3b89kM8B7iqRHbnL/view?usp=sharing',
+      'https://drive.google.com/file/d/1QlLVYXcDAAaIylMueXkX0O0D7XjzulbD/view?usp=sharing',
+      'https://drive.google.com/file/d/1t8lD7QgBtFynkkrkBwaOQdt9xyr0YWvS/view?usp=sharing',
+      'https://drive.google.com/file/d/14IhKBmdvWIChv9EUP3_I2Oy-2Ea6GWhM/view?usp=sharing',
+      'https://drive.google.com/file/d/1rnq8gPd_CwFGjdxFOKevi26uBTE29sPz/view?usp=sharing',
+      'https://drive.google.com/file/d/1ul003UUc4bEgUwLhAbRzLT6pZDpVtP45/view?usp=sharing',
+      'https://drive.google.com/file/d/19PH3bLOTSyyLz52tgFGWFJPHH0COcdBd/view?usp=sharing',
+      'https://drive.google.com/file/d/115tmeSpHYpGwxUECUOeoCs6AASub9vKH/view?usp=sharing',
+      'https://drive.google.com/file/d/1igsEagTzJuT4zfDCW4G3pOuVnRtt88EP/view?usp=sharing',
+      'https://drive.google.com/file/d/1ujYMs7f6_y5j710FAiT-_wlG_B-7VvOS/view?usp=sharing',
+      'https://drive.google.com/file/d/19-VXTL3ihgmEw9PyuMQdeiCceCYxAPTV/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '제작', names: '노유진' }
+          ],
+          [
+            { role: '감독', names: '남궁건, 노유진' },
+            { role: '각본', names: '노유진' }
+          ],
+          [
+            { role: 'AI 아티스트', names: '남궁건, 노유진' }
+          ],
+          [
+            { role: '음악', names: '이원홍' },
+            { role: 'CG', names: '김민경' },
+            { role: '편집', names: '남궁건' }
+          ]
+        ]
+      }
+    ]
+  },
+  {
     id: 'd12',
     category: ProjectCategory.DIRECTING,
     title: '유서 파이널 최종',
@@ -171,7 +219,7 @@ export const PROJECTS: Project[] = [
         title: '만든 사람들',
         groups: [
           [
-            { role: '연출', names: '남궁건' }
+            { role: '각본/감독', names: '남궁건' }
           ],
           [
             { role: '촬영', names: '장석현' },
@@ -180,6 +228,9 @@ export const PROJECTS: Project[] = [
           [
             { role: '조감독/미술', names: '정수정' },
             { role: '동시녹음', names: '이진석' }
+          ],
+          [
+            { role: '편집', names: '남궁건' }
           ]
         ]
       }
@@ -389,7 +440,7 @@ export const PROJECTS: Project[] = [
     videoUrl: '/assets/aistudio/_______________fa3ca49d.mp4',
     videoPosterUrl: '/assets/aistudio/____________________________1d1d106e.jpg',
     posterUrl: 'https://drive.google.com/file/d/1R6YheFAS7qbKeM0PWPcKincVqvhATKjy/view?usp=share_link',
-    synopsis: `“죽은 사람 무덤 앞에서 춤을 추면, 그 사람의 영혼을 부를 수 있다.” 
+    synopsis: `“죽은 사람 무덤 앞에서 춤을 추면, 그 사람의 영혼을 부를 수 있대.” 
 지애는 아버지의 무덤 앞에서 탭 댄스를 추려고 한다. 
 도애는 그런 언니가 미쳤다고만 생각했다.`,
     awardsList: [
@@ -892,6 +943,54 @@ export const PROJECTS: Project[] = [
   },
 
   // --- AI FILM ---
+  {
+    id: 'ai4',
+    category: ProjectCategory.AI_FILM,
+    title: '고래의 노래',
+    titleEn: 'The Whale Song',
+    year: '2026',
+    role: 'Director',
+    isAI: true,
+    genre: 'Drama, Fantasy',
+    runtime: '8min 15sec',
+    posterUrl: 'https://drive.google.com/file/d/19-VXTL3ihgmEw9PyuMQdeiCceCYxAPTV/view?usp=sharing',
+    synopsis: `심해 조난 사고에서 고래의 노래에 이끌려 기적적으로 생환한 다이버가, 평생 그 소리를 그리워하며 찾아헤매다 생의 마지막 순간 고래의 주파수와 공명하며 숨을 거두는 이야기.`,
+    stillPhotos: [
+      'https://drive.google.com/file/d/1juZkdTzoXtYXWkkt3b89kM8B7iqRHbnL/view?usp=sharing',
+      'https://drive.google.com/file/d/1QlLVYXcDAAaIylMueXkX0O0D7XjzulbD/view?usp=sharing',
+      'https://drive.google.com/file/d/1t8lD7QgBtFynkkrkBwaOQdt9xyr0YWvS/view?usp=sharing',
+      'https://drive.google.com/file/d/14IhKBmdvWIChv9EUP3_I2Oy-2Ea6GWhM/view?usp=sharing',
+      'https://drive.google.com/file/d/1rnq8gPd_CwFGjdxFOKevi26uBTE29sPz/view?usp=sharing',
+      'https://drive.google.com/file/d/1ul003UUc4bEgUwLhAbRzLT6pZDpVtP45/view?usp=sharing',
+      'https://drive.google.com/file/d/19PH3bLOTSyyLz52tgFGWFJPHH0COcdBd/view?usp=sharing',
+      'https://drive.google.com/file/d/115tmeSpHYpGwxUECUOeoCs6AASub9vKH/view?usp=sharing',
+      'https://drive.google.com/file/d/1igsEagTzJuT4zfDCW4G3pOuVnRtt88EP/view?usp=sharing',
+      'https://drive.google.com/file/d/1ujYMs7f6_y5j710FAiT-_wlG_B-7VvOS/view?usp=sharing',
+      'https://drive.google.com/file/d/19-VXTL3ihgmEw9PyuMQdeiCceCYxAPTV/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '만든 사람들',
+        groups: [
+          [
+            { role: '제작', names: '노유진' }
+          ],
+          [
+            { role: '감독', names: '남궁건, 노유진' },
+            { role: '각본', names: '노유진' }
+          ],
+          [
+            { role: 'AI 아티스트', names: '남궁건, 노유진' }
+          ],
+          [
+            { role: '음악', names: '이원홍' },
+            { role: 'CG', names: '김민경' },
+            { role: '편집', names: '남궁건' }
+          ]
+        ]
+      }
+    ]
+  },
   {
     id: 'ai1',
     category: ProjectCategory.AI_FILM,

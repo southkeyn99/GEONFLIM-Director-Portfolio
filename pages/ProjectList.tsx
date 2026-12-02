@@ -146,7 +146,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
               <div className="space-y-3">
                 <div className="space-y-1">
                   <div className="flex justify-between items-baseline gap-4">
-                    <h3 className="text-lg md:text-xl font-serif text-white tracking-tight leading-tight flex-1">
+                    <h3 className={`text-lg md:text-xl ${/[가-힣]/.test(project.title) ? 'font-gothic' : 'font-serif'} text-white tracking-tight leading-tight flex-1`}>
                       {project.title}
                     </h3>
                     <span className="text-yellow-500 font-bold text-xs tracking-wider shrink-0">
@@ -187,7 +187,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                               <i className="fas fa-award text-[8px] text-yellow-600 flex-shrink-0"></i>
                             )}
                             {suffixText ? (
-                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-tight italic truncate`}>
+                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-relaxed py-[1px] italic truncate`}>
                                 {link ? (
                                   <a
                                     href={link}
@@ -222,12 +222,12 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={(e) => e.stopPropagation()}
-                                className={`text-[9px] md:text-[10px] ${textColor} ${linkHoverColor} hover:underline leading-tight italic truncate cursor-pointer transition-colors`}
+                                className={`text-[9px] md:text-[10px] ${textColor} ${linkHoverColor} hover:underline leading-relaxed py-[1px] italic truncate cursor-pointer transition-colors`}
                               >
                                 {text}
                               </a>
                             ) : (
-                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-tight italic truncate`}>
+                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-relaxed py-[1px] italic truncate`}>
                                 {text}
                               </p>
                             )}

@@ -88,7 +88,7 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
           {/* Right Column: Title, Synopsis, Recognition */}
           <div className="flex-grow space-y-24 max-w-2xl">
             <div className="space-y-4">
-              <h2 className="text-4xl md:text-5xl lg:text-7xl font-serif text-white tracking-tight leading-[1.1] uppercase break-keep">
+              <h2 className={`text-4xl md:text-5xl lg:text-7xl ${/[가-힣]/.test(project.title) ? 'font-gothic' : 'font-serif'} text-white tracking-tight leading-[1.1] uppercase break-keep`}>
                 {project.title}
               </h2>
               {project.titleEn && (
