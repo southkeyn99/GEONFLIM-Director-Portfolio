@@ -187,7 +187,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                               <i className="fas fa-award text-[8px] text-yellow-600 flex-shrink-0"></i>
                             )}
                             {suffixText ? (
-                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-relaxed py-[1px] italic truncate`}>
+                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-relaxed py-[1px] italic break-keep`}>
                                 {link ? (
                                   <a
                                     href={link}
@@ -222,12 +222,12 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                                 onClick={(e) => e.stopPropagation()}
-                                className={`text-[9px] md:text-[10px] ${textColor} ${linkHoverColor} hover:underline leading-relaxed py-[1px] italic truncate cursor-pointer transition-colors`}
+                                className={`text-[9px] md:text-[10px] ${textColor} ${linkHoverColor} hover:underline leading-relaxed py-[1px] italic break-keep cursor-pointer transition-colors`}
                               >
                                 {text}
                               </a>
                             ) : (
-                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-relaxed py-[1px] italic truncate`}>
+                              <p className={`text-[9px] md:text-[10px] ${textColor} leading-relaxed py-[1px] italic break-keep`}>
                                 {text}
                               </p>
                             )}
