@@ -254,7 +254,7 @@ export const PROJECTS: Project[] = [
     awardsList: [
       { text: '제 4회 경기도예술영화제 대상', link: 'https://www.yjb0802.com/news/articleView.html?idxno=54461', isFestival: true, isAward: true },
       { text: '나스 쇼트 필름페스티벌-나스어워드 2026', link: 'https://filmfest.nasu-fc.com/?pro=「父ちゃん」', suffixText: '최우수상', suffixLink: 'https://www.instagram.com/p/Dfv01lqH-NL/?img_index=2', isFestival: true, isAward: true },
-      { text: '제18회 후쿠오카 인디펜던트 영화제 2026 경쟁 부문 (배우상, 작품상 노미네이트)', link: 'https://fidff.com/2026_films/competition/4929/', isFestival: true },
+      { text: '제18회 후쿠오카 인디펜던트 영화제 2026 최우수 연기상 (작품상 노미네이트)', link: 'https://fidff.com/2026_films/competition/4929/', isFestival: true, isAward: true },
       { text: '제 3회 UFO 영화제 초청상영', link: 'https://www.instagram.com/p/DRJUAyyicC7/?img_index=2', isFestival: true },
       { text: '2026 팔마·바사스 국제 단편 영화제 U-NEXT SELECTION', isFestival: true },
       { text: '제 36회 유바리국제판타스틱영화제 국제단편경쟁', link: 'https://www.yubari-fanta.com/film/panic-disorder', isFestival: true },

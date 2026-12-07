@@ -14,6 +14,11 @@ const formatFestivalLines = (award: AwardItem): [string, string, string] | null 
     return ['2026', '나스 쇼트 필름페스티벌', '나스어워드 최우수상'];
   }
 
+  // Special case for Fukuoka Independent Film Festival
+  if (fullText.includes('후쿠오카 인디펜던트 영화제')) {
+    return ['제18회 · 2026', '후쿠오카 인디펜던트 영화제', '최우수 연기상'];
+  }
+
   // Pattern: Leading edition/year + festival/competition name + award name
   const match = fullText.match(
     /^(제\s*\d+회|\d{2,4}년(?:\s*\d+회)?|\d{4})\s+(.+?(?:영화제|페스티벌|공모전))\s+(.+)$/
