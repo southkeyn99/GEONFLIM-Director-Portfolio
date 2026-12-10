@@ -25,6 +25,97 @@ export const DIRECTOR_INFO = {
 export const PROJECTS: Project[] = [
   // --- DIRECTING ---
   {
+    id: 'd14',
+    category: ProjectCategory.DIRECTING,
+    title: '지영이 찾기',
+    titleEn: 'Finding Ji-young',
+    year: '2027',
+    role: 'Director / Writer',
+    genre: 'Mystery, Experimental',
+    runtime: '14min 59sec',
+    posterUrl: 'https://drive.google.com/file/d/17jWL4XT1OsWDrsSvyudaqeiGI16rihGD/view?usp=sharing',
+    synopsis: `전 애인 지영을 다음 영화의 주인공으로 캐스팅하려는 재성. 
+그런 그에게 어제 헤어진 수빈이 불쑥 찾아와 주인공을 자신이 하겠다고 우긴다.
+난감해진 재성 앞에, 이번에는 지영이 찾아온다.`,
+    stillPhotos: [
+      'https://drive.google.com/file/d/1qfCdY8xxuTzXTFO8vF2okH4lDayC8z8l/view?usp=sharing',
+      'https://drive.google.com/file/d/1KrJQNz54haZKzsWxlBmW29e3FUy1UG3t/view?usp=sharing',
+      'https://drive.google.com/file/d/1b0ccx9DuK4KroT-az1K6R8GKp8E0llKS/view?usp=sharing',
+      'https://drive.google.com/file/d/1-Capg7CfzzwSPNlOyb8Lwe4JTRge_e34/view?usp=sharing',
+      'https://drive.google.com/file/d/17jWL4XT1OsWDrsSvyudaqeiGI16rihGD/view?usp=sharing',
+      'https://drive.google.com/file/d/1Zw3-xUkutSynXn5Ui8HbqLa4ow6qkmN6/view?usp=sharing',
+      'https://drive.google.com/file/d/1o19ys5Ei3MW_TxC1ax8wqCxPcitp3PKq/view?usp=sharing',
+      'https://drive.google.com/file/d/1oncQGQK6xsziE8knX-SY779Y0r5rd7U1/view?usp=sharing',
+      'https://drive.google.com/file/d/1ii4KVWXdcdPqw5bqr8m56y8K-mFgJE_g/view?usp=sharing',
+      'https://drive.google.com/file/d/1WBZKGJHQ1Tor3f5q0vXuo0ULh5gi_Db7/view?usp=sharing',
+      'https://drive.google.com/file/d/1kda-mmzNI-zMC3NKUDrYpQLTT6vLePW-/view?usp=sharing',
+      'https://drive.google.com/file/d/1wZFMrTcrFtPCdnSRhaRZgc3B37-H3vZd/view?usp=sharing',
+      'https://drive.google.com/file/d/1VGP_wln_hFi7tOH9r2IzKNlCAhzyg4nq/view?usp=sharing',
+      'https://drive.google.com/file/d/1xgaaAZvrJQFge3ckj5Dkbn6l6W8hvi0H/view?usp=sharing',
+      'https://drive.google.com/file/d/1SoPrvzUsD4MvpaoqyIXub8LG_JYRDLNl/view?usp=sharing',
+      'https://drive.google.com/file/d/1xZLszfxHjmOWtcLcUxdMZfeSE9MdCwYw/view?usp=sharing',
+      'https://drive.google.com/file/d/16SbUj8iWEx84Mk0l51f7rZFf2ae36-60/view?usp=sharing',
+      'https://drive.google.com/file/d/18rpJKiDksPvmcI4EDIUQBhd1DehE39xT/view?usp=sharing',
+      'https://drive.google.com/file/d/1VVXxAfWJ__TG5B5FMfwKod3pG-xzd8TC/view?usp=sharing',
+      'https://drive.google.com/file/d/16wG9bM4zehcpcAeBui46VdFUnz2x3lmb/view?usp=sharing',
+      'https://drive.google.com/file/d/1g5txKKmzWzk_00SHfyphQyRhXsnrAP8O/view?usp=sharing',
+      'https://drive.google.com/file/d/1p5PZMTAuwNrIbccaxfuyQXcS1oetfhlE/view?usp=sharing',
+      'https://drive.google.com/file/d/13J_vcURCuWO5Ez0u4aXXNi09fX7sSaKV/view?usp=sharing',
+      'https://drive.google.com/file/d/1B5KiFtmv3Aj4yW6Xmd4fnbYOz43mOiFB/view?usp=sharing',
+      'https://drive.google.com/file/d/1XbnhjM6GGF2jw6tvxhEtn2JuJgPRg-tQ/view?usp=sharing',
+      'https://drive.google.com/file/d/1fRKzYp0DuJdJVwiAIOWKJSIbvUjk7RD2/view?usp=sharing',
+      'https://drive.google.com/file/d/10m2rjYB5uy-cY7kFnZ0wAGV0XEGGpJ7c/view?usp=sharing'
+    ],
+    credits: [
+      {
+        title: '나온 사람들',
+        groups: [
+          [
+            { role: '오재성', names: '박현' },
+            { role: '수빈', names: '신아진' },
+            { role: '지영', names: '박예나' }
+          ]
+        ]
+      },
+      {
+        title: '만든사람들',
+        groups: [
+          [
+            { role: '제작', names: '고은지, 남궁건' }
+          ],
+          [
+            { role: '각본/감독', names: '남궁건' },
+            { role: '조감독', names: '이시영' }
+          ],
+          [
+            { role: '프로듀서', names: '김지현' }
+          ],
+          [
+            { role: '촬영', names: '고은지' },
+            { role: '촬영부', names: '김나연' }
+          ],
+          [
+            { role: '조명', names: '윤찬우' }
+          ],
+          [
+            { role: '동시녹음', names: '이신희' }
+          ],
+          [
+            { role: '소품제작', names: '고은지' }
+          ],
+          [
+            { role: '음악', names: '손희정' },
+            { role: '믹싱', names: '강민석' }
+          ],
+          [
+            { role: '편집', names: '남궁건' },
+            { role: '색보정', names: '박민영' }
+          ]
+        ]
+      }
+    ]
+  },
+  {
     id: 'd13',
     category: ProjectCategory.DIRECTING,
     title: '고래의 노래',
