@@ -182,9 +182,9 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
         <div className="absolute inset-0 z-0 bg-black overflow-hidden flex items-center justify-center">
           {/* Background Image */}
           <img 
-            src="/assets/aistudio/10_c90962fd.jpg" 
+            src="/assets/aistudio/23_91f9d8fd.jpg" 
             alt="Hero Background" 
-            className="w-[172%] max-w-none max-h-full h-auto object-contain lg:w-full lg:h-full lg:max-w-full lg:object-cover object-center"
+            className="w-full h-full object-cover object-[58%_center] md:w-[138%] md:max-w-none md:max-h-full md:h-auto md:object-contain lg:w-full lg:h-full lg:max-w-full lg:object-cover md:object-center"
           />
         </div>
         
