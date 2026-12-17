@@ -179,24 +179,13 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
     <div className="bg-black">
       {/* Hero Section */}
       <section className="relative h-screen w-full flex items-center justify-center overflow-hidden">
-        <div className="absolute inset-0 z-0 bg-black overflow-hidden">
-          {/* Background Image (7th still photo of 유서 파이널 최종) */}
+        <div className="absolute inset-0 z-0 bg-black overflow-hidden flex items-center justify-center">
+          {/* Background Image */}
           <img 
-            src="/images/the_last_letter_7.jpg" 
+            src="/assets/aistudio/10_c90962fd.jpg" 
             alt="Hero Background" 
-            onError={(e) => {
-              e.currentTarget.src = formatImageUrl("https://drive.google.com/file/d/1SZ5dJVlaoT9ORM5ejdyHc3F9_8ZfBdD8/view?usp=sharing");
-            }}
-            className="w-full h-full object-cover object-center brightness-125 contrast-[1.08]"
+            className="w-[172%] max-w-none max-h-full h-auto object-contain lg:w-full lg:h-full lg:max-w-full lg:object-cover object-center"
           />
-
-          {/* Natural top and bottom edge blending gradients */}
-          <div className="absolute inset-x-0 top-0 h-32 md:h-44 bg-gradient-to-b from-black via-black/60 to-transparent pointer-events-none"></div>
-          <div className="absolute inset-x-0 bottom-0 h-36 md:h-52 bg-gradient-to-t from-black via-black/60 to-transparent pointer-events-none"></div>
-
-          {/* Subtle cinematic vignette */}
-          <div className="absolute inset-0 bg-gradient-to-r from-black/30 via-transparent to-black/30 pointer-events-none"></div>
-          <div className="absolute inset-0 bg-black/15 pointer-events-none"></div>
         </div>
         
         <div className="relative z-10 text-center px-6 max-w-5xl">
