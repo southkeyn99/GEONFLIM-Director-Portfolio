@@ -75,7 +75,7 @@ const ProjectList: React.FC<ProjectListProps> = ({ category, projects }) => {
                         e.currentTarget.src = '/images/the_last_letter_poster.jpg';
                       }
                     }}
-                    className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${project.title === '노이즈캔슬링' ? 'object-[33.3%_center]' : project.title === '문' ? 'object-[33.3%_center]' : ''}`}
+                    className={`w-full h-full object-cover transition-transform duration-700 group-hover:scale-105 ${project.title === '노이즈캔슬링' ? 'object-[33.3%_center]' : project.title === '문' ? 'object-[33.3%_center]' : project.title === '지영이 찾기' ? 'object-[58%_center]' : ''}`}
                   />
                 ) : (
                   <div className="w-full h-full flex items-center justify-center text-[10px] tracking-widest text-neutral-700 font-serif italic">

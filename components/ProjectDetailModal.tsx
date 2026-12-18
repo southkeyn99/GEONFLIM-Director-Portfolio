@@ -62,7 +62,7 @@ const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({ project, onClos
                       e.currentTarget.src = '/images/the_last_letter_poster.jpg';
                     }
                   }}
-                  className={`w-full h-full object-cover ${project.title === '노이즈캔슬링' ? 'object-[33.3%_center]' : project.title === '문' ? 'object-[33.3%_center]' : ''}`}
+                  className={`w-full h-full object-cover ${project.title === '노이즈캔슬링' ? 'object-[33.3%_center]' : project.title === '문' ? 'object-[33.3%_center]' : project.title === '지영이 찾기' ? 'object-[58%_center]' : ''}`}
                   alt={project.title}
                 />
               ) : (

@@ -33,7 +33,7 @@ export const PROJECTS: Project[] = [
     role: 'Director / Writer',
     genre: 'Mystery, Experimental',
     runtime: '14min 59sec',
-    posterUrl: 'https://drive.google.com/file/d/17jWL4XT1OsWDrsSvyudaqeiGI16rihGD/view?usp=sharing',
+    posterUrl: '/assets/aistudio/23_91f9d8fd.jpg',
     synopsis: `전 애인 지영을 다음 영화의 주인공으로 캐스팅하려는 재성. 
 그런 그에게 어제 헤어진 수빈이 불쑥 찾아와 주인공을 자신이 하겠다고 우긴다.
 난감해진 재성 앞에, 이번에는 지영이 찾아온다.`,
