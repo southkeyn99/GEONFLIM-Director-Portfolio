@@ -125,6 +125,8 @@ export const PROJECTS: Project[] = [
     isAI: true,
     genre: 'Drama, Fantasy',
     runtime: '8min 15sec',
+    videoUrl: '/assets/aistudio/_______________________30s__c19e186a.mp4',
+    videoPosterUrl: '/assets/aistudio/___________2026-12-18______9.00.20_b5410e76.jpg',
     posterUrl: '/assets/aistudio/___________________da89e0e1.jpeg',
     synopsis: `심해 조난 사고에서 고래의 노래에 이끌려 기적적으로 생환한 다이버가, 평생 그 소리를 그리워하며 찾아헤매다 생의 마지막 순간 고래의 주파수와 공명하며 숨을 거두는 이야기.`,
     stillPhotos: [
@@ -1044,6 +1046,8 @@ export const PROJECTS: Project[] = [
     isAI: true,
     genre: 'Drama, Fantasy',
     runtime: '8min 15sec',
+    videoUrl: '/assets/aistudio/_______________________30s__c19e186a.mp4',
+    videoPosterUrl: '/assets/aistudio/___________2026-12-18______9.00.20_b5410e76.jpg',
     posterUrl: '/assets/aistudio/___________________da89e0e1.jpeg',
     synopsis: `심해 조난 사고에서 고래의 노래에 이끌려 기적적으로 생환한 다이버가, 평생 그 소리를 그리워하며 찾아헤매다 생의 마지막 순간 고래의 주파수와 공명하며 숨을 거두는 이야기.`,
     stillPhotos: [
