@@ -628,6 +628,7 @@ export const PROJECTS: Project[] = [
     runtime: '63min 47sec',
     aspectRatio: '2.35:1',
     videoUrl: '/assets/aistudio/________________________________8e529f00.mp4',
+    videoPosterUrl: '/assets/aistudio/___________2026-12-19______4.49.07_21ff06b7.jpg',
     posterUrl: 'https://drive.google.com/file/d/1deNl-oHGpSjmVxd5CbFZovAMTsyAFLPm/view?usp=share_link',
     description: `"우리도 그린스크린처럼\n‘나’라는 역할에서 벗어나, 무한한 가능성을 가질 순 없는 걸까."`,
     synopsis: `해변에서 녹색 페인트를 뒤집어쓰고 실종된 의문의 여자 
@@ -1241,6 +1242,7 @@ export const PROJECTS: Project[] = [
     runtime: '63min 47sec',
     aspectRatio: '2.35:1',
     videoUrl: '/assets/aistudio/________________________________8e529f00.mp4',
+    videoPosterUrl: '/assets/aistudio/___________2026-12-19______4.49.07_21ff06b7.jpg',
     posterUrl: 'https://drive.google.com/file/d/1deNl-oHGpSjmVxd5CbFZovAMTsyAFLPm/view?usp=share_link',
     description: `"우리도 그린스크린처럼\n‘나’라는 역할에서 벗어나, 무한한 가능성을 가질 순 없는 걸까."`,
     synopsis: `해변에서 녹색 페인트를 뒤집어쓰고 실종된 의문의 여자 
