@@ -513,7 +513,7 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
                   Director's Profile
                 </div>
                 <h2 className="text-5xl md:text-7xl font-serif text-white tracking-tight leading-none uppercase">
-                  {director.name} <br />
+                  <span className="font-gothic">{director.name}</span> <br />
                   <span className="text-neutral-700 italic text-3xl md:text-5xl lowercase font-serif mt-2 block">{director.nameEn}</span>
                 </h2>
               </header>
