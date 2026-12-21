@@ -22,8 +22,16 @@ const Navbar: React.FC = () => {
       <div className="max-w-7xl mx-auto px-6">
         <div className="flex justify-between h-20">
           <div className="flex items-center">
-            <Link to="/" className="text-xl font-serif font-bold tracking-widest text-white uppercase">
-              GEON's FLIM<span className="text-yellow-500">.</span>
+            <Link
+              to="/"
+              aria-label="GEON'S FILM."
+              className="flex items-center justify-center h-8 md:h-9 aspect-[1140/370] overflow-hidden flex-shrink-0"
+            >
+              <img
+                src="/assets/aistudio/GEONS_FILM_Ivory_Transparent_33269cf1.png"
+                alt="GEON'S FILM."
+                className="w-[110%] max-w-none h-auto block object-contain"
+              />
             </Link>
           </div>
 

@@ -198,9 +198,15 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
             <span className="w-8 md:w-12 h-px bg-yellow-500/60"></span>
           </div>
 
-          {/* Director Name in refined cinematic editorial serif */}
-          <h1 className="text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-serif font-bold text-white mb-8 md:mb-12 tracking-[0.06em] md:tracking-[0.1em] uppercase leading-tight drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)]">
-            {director.nameEn}
+          {/* Hero Logo */}
+          <h1 className="mb-8 md:mb-12 flex justify-center drop-shadow-[0_4px_24px_rgba(0,0,0,0.9)]">
+            <span className="flex items-center justify-center w-[280px] sm:w-[400px] md:w-[480px] lg:w-[560px] max-w-full aspect-[1140/370] overflow-hidden">
+              <img
+                src="/assets/aistudio/GEONS_FILM_Ivory_Transparent_33269cf1.png"
+                alt="GEON'S FILM."
+                className="w-[110%] max-w-none h-auto block object-contain"
+              />
+            </span>
           </h1>
 
           {/* Visual Storyteller Sub-element */}
