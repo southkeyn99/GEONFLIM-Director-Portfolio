@@ -526,7 +526,7 @@ const Home: React.FC<HomeProps> = ({ projects, director }) => {
 
               <div className="prose prose-invert max-w-none">
                 {/* 우측 정렬을 맞추기 위해 text-justify와 break-all 속성을 적용 */}
-                <p className="text-[14px] md:text-[17px] text-neutral-300 leading-[2.2] font-normal tracking-tight whitespace-pre-line text-justify break-all font-sans opacity-90">
+                <p className="text-[15px] md:text-[18px] text-neutral-300 leading-[2.2] font-normal tracking-tight whitespace-pre-line text-justify break-all font-sans opacity-90">
                   {director.bio}
                 </p>
               </div>
